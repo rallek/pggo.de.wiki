@@ -25,3 +25,25 @@ Kirchen, Einrichtungen und wichtige Gebäude werden abgebildet. Zugang nur für 
 * Ein Foto
 * ein langes Textfeld
 * ein angehängtes Album mit Einträgen, die je ein Foto, Einen Titel, Copyright und einen kurzen text enthalten
+
+## Team Darstellung
+Pfarrteams, Pastoralteam, Pfarrgemeinderäte, usw. sollen pro Person darstellbar sein
+
+## Kindergärten
+
+wie Einrichtungen? Oder was extra?
+
+## Gruppen und Verbände
+
+wie Einrichtungen? Oder was Extra?
+
+## Gottesdienste
+
+wie bislang oder wird da was anderes gewünscht?
+
+### Vorschlag für die Zeit nach dem Neustart:
+
+Eine Liste, die alle Standardgottesdienste enthält. Zu jedem Eintrag kann ein zeitlich befriteter Kommentar hinzugefügt werden, um z.B. Ausfälle oder Besonderheiten anzukündigen. Das muss dann aber jemand pflegen!
+
+## FAQ
+wird nachgeliefert. Hatten wir bislang nicht, ist erst nach dem Neustart zu besprechen.
