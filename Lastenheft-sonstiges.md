@@ -12,11 +12,11 @@ Es wird verschiedenen Gruppen geben, die unterschiedliche Rechte besitzen
 
 - Redakteure
 
-    Diese können Beiträge und Termine verfassen.
+    Diese können Beiträge und Termine verfassen, sowie Downloads hochladen.
 
 - Anwender
 
-    Auch diese können Beiträge und Termine verfassen. Diese müssen jedoch erst durch das Webseitenteam geprüft und freigegeben werden. Anwender können sich in der Gruppe Redakteure eigenständig anmelden. Diese Anmeldung muss aber vom Webseitenteam freigegeben werden. Das erfolgt erst, wenn der Anwender durch einreichen mehrerer Beiträge bewiesen hat, dass er das System verstanden hat und qualitativ angemessene Beiträge verfassen kann.
+    Auch diese können Beiträge ggf. mit Termine verfassen, aber keine Downloads hochladen. Die Beiträge müssen jedoch erst durch das Webseitenteam geprüft und freigegeben werden. Anwender können sich in der Gruppe Redakteure eigenständig anmelden. Diese Anmeldung muss aber vom Webseitenteam freigegeben werden. Das erfolgt erst, wenn der Anwender durch einreichen mehrerer Beiträge bewiesen hat, dass er das System verstanden hat und qualitativ angemessene Beiträge verfassen kann.
 
 - Webseitenteam
 
