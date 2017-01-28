@@ -1,6 +1,7 @@
 # Inhalt der Webseite
 Die vier Kirchengemeinden sollen einen gemeinsamen Webauftritt bekommen. Dieser Auftritt wird verschiedene Inhalte darstellen, die im Folgenden beschreiben werden.
 ## Beiträge und Termine
+
 Folgende Inhalte sind darzustellen
 * Einleitungstext (Pflicht)
 * Haupttext
@@ -18,3 +19,9 @@ Folgende Inhalte sind darzustellen
 
     Jedem Termin können mehere Beiträge zugewiesen werden (Voranzeige, Erinnerung, Berichterstattung)
 
+## Darstellung der Einrichtungen
+Kirchen, Einrichtungen und wichtige Gebäude werden abgebildet. Zugang nur für Redakteure.
+
+* Ein Foto
+* ein langes Textfeld
+* ein angehängtes Album mit Einträgen, die je ein Foto, Einen Titel, Copyright und einen kurzen text enthalten
