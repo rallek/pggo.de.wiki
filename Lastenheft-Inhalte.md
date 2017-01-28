@@ -47,3 +47,14 @@ Eine Liste, die alle Standardgottesdienste enthält. Zu jedem Eintrag kann ein z
 
 ## FAQ
 wird nachgeliefert. Hatten wir bislang nicht, ist erst nach dem Neustart zu besprechen.
+
+## Downloads
+Hier können verschiedenste Downloads angeboten werden. Durch Kategorisierung sind diese auch auf spezifischen Seiten gefiltert darstellbar.
+
+Typische Downloads sind:
+- Sonntagsbriefe
+- Anmeldungsformulare
+- Jahresprogramme
+- Infomaterialien
+
+Im Editor der Textfelder können die Downloads ausgewählt und als Link eingebettet werden.
