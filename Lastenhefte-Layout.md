@@ -1,6 +1,6 @@
 # Layoutanforderungen
 
-Das layout soll responsive sein, also bei Darstellung auf kleinen Bildschirmen, wie Tabletts oder Smartphones seinen Umbruch entsprechend ändern
+Das Layout soll responsive sein, also bei Darstellung auf kleinen Bildschirmen, wie Tabletts oder Smartphones seinen Umbruch entsprechend ändern
 
 # Startseite
 (Dazu werde ich ein Mockup anfertigen, damit man sich das besser vorstellen kann)
